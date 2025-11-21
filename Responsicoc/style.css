@@ -1,0 +1,149 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #8b0000; 
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+.hero-section {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border: 3px solid #8b0000; 
+    border-radius: 8px;
+    text-align: center;
+}
+
+.hero-section h2 {
+    color: #8b0000;
+}
+
+.gallery-container {
+    display: flex; 
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+
+.troop {
+    margin: 10px;
+    cursor: pointer;
+    border: 3px solid transparent; 
+    padding: 5px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.troop img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.troop p {
+    margin: 5px 0 0 0;
+    font-weight: bold;
+}
+
+.troop.selected {
+    border-color: green;
+    transform: scale(1.05);
+}
+
+#battle-form h3 {
+    color: #8b0000;
+    margin-top: 30px;
+}
+
+.form-group {
+    margin: 15px 5px;
+    display: inline-block;
+}
+
+.form-group label {
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+.form-group select {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.cta-button {
+    background-color: #f39c12; 
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: block;
+    margin: 20px auto 0 auto;
+}
+
+.cta-button:hover {
+    background-color: #e67e22;
+}
+
+#arena-section {
+    display: none; 
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.arena-fighter img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.vs-text {
+    margin: 0 20px;
+    text-align: center;
+}
+
+.vs-text p:first-child {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #8b0000;
+    margin: 0;
+}
+
+#battle-narration {
+    font-style: italic;
+    color: #555;
+    margin-top: 10px;
+}
+
+footer {
+    background-color: #8b0000;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9rem; 
+}

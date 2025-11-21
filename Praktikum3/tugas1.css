@@ -1,0 +1,41 @@
+body {background: white;}
+h2 {
+    font-family: "times new roman";
+    background-color: rgb(35, 33, 33);
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+
+table {
+    background: green;
+    margin: auto;
+    padding: 5px;
+    width: 30%;
+    height: 100px;
+    border-width: 0px;
+    color: white;
+    font-family: "times new roman";
+    text-align: center;
+}
+
+table1 {
+    background: green;
+    margin: auto;
+    padding: 5px;
+    width: 68%;
+    height: 50px;
+    border-width: 0px;
+    color: white;
+    font-family: "times new roman";
+    text-align: center;
+}
+
+h3 {
+    font-family: "times new roman";
+    background-color: gray;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+

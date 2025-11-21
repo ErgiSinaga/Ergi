@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Praktikum Pemrograman Web</title>
+    </head>
+    <body>
+        <h1>Aplikasi Konversi Nilai</h1>
+
+        <form method="post" name="knfrsinilai" onsubmit="return false;">
+            <table>
+                <tr>
+                    <td>Nilai :</td>
+                    <td>
+                        <input id="nilai" type="number" name="nilai" min="0" max="100">
+                        <button type="button" onclick="konversi()">Konversi</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+        <br><br>
+        <div id="hasilKonversi"></div>
+        <script>
+            function konversi(){
+                const nilai = document.getElementById("nilai").value;
+                let hasil = "";
+                let output = document.getElementById("hasilKonversi");
+
+                if(nilai === "") {
+                    output.textContent = "Masukkan nilai dulu";
+                    return;
+                }
+
+                if(nilai >= 81 && nilai <= 100){
+                    hasil = "A";
+                }else if(nilai >= 61 && nilai < 81){
+                    hasil = "B";
+                }else if(nilai >= 41 && nilai < 61){
+                    hasil = "C";
+                }else if(nilai >= 21 && nilai < 41){
+                    hasil = "D";
+                }else if(nilai >= 0 && nilai < 21){
+                    hasil = "E";
+                }else{
+                    hasil = "Nilai tidak valid";
+                    return;
+                }
+                output.textContent = "Hasil konversi nilai: " + hasil;
+            }
+        </script>
+    </body>
+</html>

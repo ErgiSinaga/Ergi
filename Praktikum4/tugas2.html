@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <meta charset="UTF-8">
+    <head>
+        <title>Praktikum Pemrograman Web</title>
+</html>
+<body>
+    <h1>Aplikasi Kalkulator Sederhana</h1>
+
+    <label for="input1">Inputan 1: </label>
+    <input type="number" id="input1">
+    <br>
+    <br>
+
+    <label for="input2">Inputan 2: </label>
+    <input type="number" id="input2">
+    <br>
+    <br>
+
+    <button onclick="hitung('+')">+</button>
+    <button onclick="hitung('-')">-</button>
+    <button onclick="hitung('*')">x</button>
+    <button onclick="hitung('/')">÷</button>
+
+    <p id="hasil">Hasil: </p>
+
+    <script>
+        function hitung(operator) {
+            const inputSatu = document.getElementById('input1');
+            const inputDua = document.getElementById('input2');
+            
+            const angka1 = parseFloat(inputSatu.value);
+            const angka2 = parseFloat(inputDua.value);
+
+            if (isNaN(angka1) || isNaN(angka2)) {
+                document.getElementById('hasil').innerText = 'Hasil: Harus diisi angka';
+                return;
+            }
+            let hasilPerhitungan;
+            switch (operator) {
+                case '+':
+                    hasilPerhitungan = angka1 + angka2;
+                    break;
+                case '-':
+                    hasilPerhitungan = angka1 - angka2;
+                    break;
+                case '*':
+                    hasilPerhitungan = angka1 * angka2;
+                    break;
+                case '/':
+                    if (angka2 === 0) {
+                        hasilPerhitungan = "Error, tidak bisa dibagi dengan 0";
+                    } else {
+                        hasilPerhitungan = angka1 / angka2;
+                    }
+                    break;
+            }
+            document.getElementById('hasil').innerText = 'Hasil: ' + hasilPerhitungan;
+        }
+    </script>
+    </body>
+</html>

@@ -1,0 +1,58 @@
+body {background: rgb(223, 223, 142);}
+h2 {
+    font-family: "Comic Sans MS";
+    background-color: brown;
+    text-align: center;
+    border-style: solid;
+}
+
+table {
+    background: gray;
+    margin: auto;
+    padding: 5px;
+    width: 68%;
+    border-width: 8px;
+    border-color: black;
+    border-style: dashed;
+}
+.kolom1 {
+    font-weight:bold;
+    width: 15%;
+}
+.kolom2 {width: 2%}
+.kolom3 {width: 83%}
+
+#txtNama, #txtKota {width: 186px;}
+#txtTgl, #txtBulan {width: 54px;}
+#txtTahun {width: 87px;}
+#txtAlamat {
+    width: 346px; height: 42px;
+}
+
+#btnKirim {
+    color: black;
+    text-align: center;
+    text-decoration: none;
+    background-color: gray;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#btnKirim:hover {
+    background-color: green;
+    box-shadow: 10px 10px grey;
+}
+
+#btnCancel {
+    color: black;
+    text-align: center;
+    text-decoration: none;
+    background-color: gray;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#btnCancel:hover {
+    background-color: red;
+    box-shadow: 10px 10px grey;
+}

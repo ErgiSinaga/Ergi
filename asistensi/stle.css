@@ -1,0 +1,167 @@
+/* General Body Style */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* Judul "SAHRONI" */
+.title {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.title span {
+    padding: 2px 8px;
+    color: #fff;
+    border-radius: 4px;
+    margin-right: 2px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+/* Memberi warna background berbeda untuk setiap huruf pada judul */
+.title span:nth-child(1) { background-color: #FF6347; } /* S */
+.title span:nth-child(2) { background-color: #FFD700; color: #222; } /* A */
+.title span:nth-child(3) { background-color: #ADFF2F; color: #222; } /* H */
+.title span:nth-child(4) { background-color: #1E90FF; } /* R */
+.title span:nth-child(5) { background-color: #BA55D3; } /* O */
+.title span:nth-child(6) { background-color: #32CD32; } /* N */
+.title span:nth-child(7) { background-color: #FF4500; } /* I */
+
+
+/* Navbar Styling */
+.navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+    display: flex;
+    gap: 4px;
+}
+
+.navbar li {
+    position: relative;
+    display: inline-block;
+}
+
+.navbar li a {
+    display: inline-block;
+    padding: 6px 16px;
+    color: #222;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+/* Warna latar belakang berbeda untuk setiap menu navbar */
+.navbar .beranda a { background: #FF6347; color: #fff; } /* Beranda */
+.navbar .statistik > a { background: #1E90FF; color: #fff; } /* Statistik */
+.navbar .tentang a { background: #20e2c2; color: #222; } /* Tentang Saya */
+.navbar .kontak a { background: #FFD700; color: #222; } /* Kontak */
+
+
+/* Dropdown Styling */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    text-align: left;
+}
+
+.dropdown-content li {
+    display: block; /* Agar submenu tampil vertikal */
+    background-color: white;
+}
+
+.dropdown-content li a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content li a:hover {
+    background-color: #f1f1f1;
+}
+
+/* Menampilkan submenu ketika pointer diarahkan ke menu statistik */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+/* Main Content Layout (Flexbox) */
+.main-content {
+    display: flex;
+    gap: 20px; /* Jarak antara kolom kiri dan kanan */
+    margin-top: 10px;
+}
+
+.profile-section {
+    flex: 2; /* Kolom kiri mengambil 3 bagian ruang */
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Jarak antara kotak profil */
+}
+
+.stats-section {
+    flex: 1; /* Kolom kanan mengambil 1 bagian ruang */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Styling untuk kotak profil di kiri */
+.profile-box {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #222;
+    border-radius: 4px;
+}
+
+.box1 { background: #FF0000; color: #222; }
+.box2 { background: #FFFF00; color: #222; font-style: italic; } /* Warna teks hitam agar terlihat */
+.box3 { background: #008000; color: #222; text-decoration: underline; }
+
+/* Styling teks sesuai permintaan (menggunakan properti CSS) */
+.nama {
+    font-weight: bold;
+}
+
+.nim {
+    font-style: italic;
+}
+
+.rank {
+    text-decoration: underline;
+}
+
+/* Styling untuk kotak statistik di kanan */
+.stats-box {
+    border: 1px solid #ccc;
+    background: #fafafa;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.stats-box h3 {
+    margin-top: 0;
+    font-size: 1.1em;
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #ccc;
+    font-size: 0.95em;
+}

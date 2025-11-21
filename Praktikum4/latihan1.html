@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Latihan</title>
+    </head>
+    <body>
+        <form method="POST" name="frmlatihan" onsubmit="return cek()">
+            <table>
+                <tr>
+                    <td>Nama</td>
+                    <td><input id="fieldnama" type="text" name="nama"></td>
+                </tr>
+                
+                <tr>
+                    <td>Email</td>
+                    <td><input id="fieldemail" type="text" name="email"></td>
+                </tr>
+
+                <tr>
+                    <td>Komentar</td>
+                    <td><textarea id="fieldkomentar" name="komentar" rows="4" cols="30"></textarea></td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">
+                        <input type="submit" name="simpan" value="Simpan">
+                    </td>
+                </tr>
+            </table>
+        </form>
+        <script>
+            function cek(){
+                const fieldnama = document.getElementById("fieldnama");
+                const fieldemail = document.getElementById("fieldemail");
+                const fieldkomentar = document.getElementById("fieldkomentar");
+
+                if(fieldnama.value == ""){
+                    alert("Nama harus diisi");
+                    fieldnama.focus();
+                    return false;
+                }
+
+                if(!/^[A-Za-z\s]+$/.test(fieldnama.value)){
+                    alert("Nama hanya boleh berisi huruf dan spasi");
+                    fieldnama.focus();
+                    return false;
+                }
+
+                if(fieldemail.value == ""){
+                    alert("Email harus diisi");
+                    fieldemail.focus();
+                    return false;
+                }
+
+                if(fieldkomentar.value == ""){
+                    alert("Komentar harus diisi");
+                    fieldkomentar.focus();
+                    return false;
+                }
+
+                alert("Pengisian form sukses");
+                return true;
+            }
+        </script>
+    </body>
+</html>

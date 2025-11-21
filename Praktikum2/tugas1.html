@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tugas 1</title>
+    </head>
+    <body>
+        <h1>Form dengan variasi text input</h1>
+        <p>Input dengan value tetap, dapat dikil tetapi tidak dapat diubah :</p>
+        <input type="text" value="Test" readonly>
+        <p>Input dengan maksimal 5 karakter</p>
+        <input type="5abcd" maxlength="5">
+        <p>Input yang tidak dapat diklik dan diubah: </p>
+        <input type="Ergi" value="Test" disabled>
+        <p>Input yang harus diisi: </p>
+        <input type="WAJIB" required>
+        <p>Input hanya dapat diisi NIM</p>
+        <input type="text" pattern="[a-z0-9]{9}" title="NIM" maxlenghth="9"><br><br>
+        <button type="submit">Submit</button>
+    </body>
+</html>

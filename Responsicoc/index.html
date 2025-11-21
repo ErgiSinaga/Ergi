@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clash of Clans Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>⚔️ Clash of Clans ⚔️</h1>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <h2>Pilih Pasukan Penyerang & Musuh!</h2>
+            <p>Klik gambar pasukan untuk melihat kekuatannya dan pilih siapa yang akan bertarung!</p>
+
+            <div class="gallery-container">
+                <div class="troop" data-name="Barbarian" data-strength="70" data-cry="Barbarian Roar!" data-img="barbarian.png">
+                    <img src="barbarian.png" alt="Barbarian">
+                    <p>Barbarian</p>
+                </div>
+                <div class="troop" data-name="Archer" data-strength="60" data-cry="Archer fires!" data-img="archer.png">
+                    <img src="archer.png" alt="Archer">
+                    <p>Archer</p>
+                </div>
+                <div class="troop" data-name="Goblin" data-strength="50" data-cry="Goblin dash!" data-img="goblin.png">
+                    <img src="goblin.png" alt="Goblin">
+                    <p>Goblin</p>
+                </div>
+                <div class="troop" data-name="Hog Rider" data-strength="80" data-cry="Hog Rider charge!" data-img="hogrider.png">
+                    <img src="hogrider.png" alt="Hog Rider">
+                    <p>Hog Rider</p>
+                </div>
+                <div class="troop" data-name="Naga" data-strength="95" data-cry="Naga blast!" data-img="naga.png">
+                    <img src="naga.png" alt="Naga">
+                    <p>Naga</p>
+                </div>
+                <div class="troop" data-name="Golem" data-strength="90" data-cry="Golem smash!" data-img="golem.png">
+                    <img src="golem.png" alt="Golem">
+                    <p>Golem</p>
+                </div>
+            </div>
+
+            <form id="battle-form">
+                <h3>Form Pilihan Pertempuran</h3>
+                <div class="form-group">
+                    <label for="penyerang-select">Penyerang:</label>
+                    <select id="penyerang-select" required>
+                        <option value="">-- Pilih Penyerang --</option>
+                        <option value="Barbarian">Barbarian</option>
+                        <option value="Archer">Archer</option>
+                        <option value="Goblin">Goblin</option>
+                        <option value="Hog Rider">Hog Rider</option>
+                        <option value="Naga">Naga</option>
+                        <option value="Golem">Golem</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="musuh-select">Musuh:</label>
+                    <select id="musuh-select" required>
+                        <option value="">-- Pilih Musuh --</option>
+                        <option value="Barbarian">Barbarian</option>
+                        <option value="Archer">Archer</option>
+                        <option value="Goblin">Goblin</option>
+                        <option value="Hog Rider">Hog Rider</option>
+                        <option value="Naga">Naga</option>
+                        <option value="Golem">Golem</option>
+                    </select>
+                </div>
+                <button type="submit" class="cta-button">Serang Sekarang!</button>
+            </form>
+
+            <section id="arena-section" style="display:none;">
+                <div class="arena-fighter">
+                    <img id="arena-attacker-img" src="" alt="Penyerang">
+                </div>
+                <div class="vs-text">
+                    <p id="vs-text">X VS X</p>
+                    <p id="battle-narration"></p>
+                </div>
+                <div class="arena-fighter">
+                    <img id="arena-enemy-img" src="" alt="Musuh">
+                </div>
+            </section>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Clash of Clans Arena - Made by Ergi</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
